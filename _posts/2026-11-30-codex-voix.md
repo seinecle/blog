@@ -37,6 +37,9 @@ Codex est l'interface en terminal d'OpenAI, et ses concurrents proposent des sol
 - Anthropic propose [Claude Code dans le terminal](https://code.claude.com/docs/en/quickstart#step-1-install-claude-code)
 - Google propose [Antigravity CLI](https://antigravity.google/product/antigravity-cli/)
 
+(à ma connaissance, Anthropic et Google ne proposent pas encore de mode vocal dans le terminal)
+
+
 ## Retour à la voix, avec un problème
 
 Le mode vocal dote donc Codex, dans le terminal, des mêmes capacités conversationnelles à l'oral que celles dont nous faisons l'expérience dans l'application ChatGPT.
@@ -92,9 +95,7 @@ Je serai ravi de partager mes impressions après une ou deux semaines d'utilisat
 
 Cela donne aussi un fond de vérité à ce mème qui montre les dernières touches dont j'ai encore besoin sur mon clavier 😁.
 
-<img width="640" height="640" alt="fsv6fru1xmog1" src="https://github.com/user-attachments/assets/208d36c6-1d9f-4dbe-a801-bda92c83cca6" />
-
-(À ceci près qu'à ma connaissance, Anthropic / Claude, qui figure sur l'image, ne propose pas encore de commandes vocales dans le terminal.)
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/a1447acf-eb1c-4089-a07c-0d9af7f86daa" />
 
 ## Prochaines étapes 😱
 
