@@ -69,7 +69,10 @@ The demo doesn't show the terminal because it is a good practice not to share pu
 
 Here is the audio:
 
-[audio_trimmed.mp3](https://github.com/user-attachments/files/35615800/audio_trimmed.mp3)
+<audio controls preload="metadata" style="width: 100%;">
+  <source src="https://github.com/user-attachments/files/35615800/audio_trimmed.mp3" type="audio/mpeg">
+  Your browser does not support the audio player.
+</audio>
 
 ## It works, but does it bring additional comfort to the coding experience?
 
