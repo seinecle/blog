@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Coder avec l'IA en utilisant la voix"
-permalink: /discussing-codex-voice/
+permalink: /discuter-codex-voix/
 published: true
 date_readable: 30 novembre 2026
 last_modified_at_readable: 30 novembre 2026
