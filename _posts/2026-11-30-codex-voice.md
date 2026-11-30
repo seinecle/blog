@@ -93,7 +93,8 @@ Happy to report how it feels after a week or two!
 
 Also, that gives some truth to this meme showing the last keys I need on my keyboard 😁.
 
-<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/edbefcbb-8445-4f43-bf14-14a6754858ed" />
+<img width="1254" height="1254" alt="Boîtier argenté aux touches d’autorisation" src="https://github.com/user-attachments/assets/06afc516-73c2-4a03-9c6d-106ec34c10e2" />
+
 
 ## Next steps 😱
 (this was suggested by a friend when I demo'ed the vocal interaction)
