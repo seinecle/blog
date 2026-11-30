@@ -21,11 +21,11 @@ Without a big announcement, [on Sept 18] OpenAI has released a new feature to it
 
 ## A little detour: what is Codex?
 Codex is a tool by OpenAI which just like ChatGPT, allows a user to chat with an AI.
-The difference is that the interface to type the prompt is a "terminal", not the familiar browser tab or mobile app that:
+The difference is that the interface to type the prompt is a "terminal", not the familiar browser tab / desktop or mobile app:
 
 <img width="1651" height="941" alt="TUI_New" src="https://github.com/user-attachments/assets/ae3c3a4c-33df-4e3a-b954-b280d02dba16" />
 
-It is called a "Terminal User Interface" (TUI) and also a "Command Line Interface" (CLI).
+It is called a "Terminal User Interface" (TUI) or also a "Command Line Interface" (CLI).
 
 This kind of interface is useful especially when working on servers: their graphical capabilities are very limited, hence the very basic design.
 In return, this allows to use AI directly on the server, which helps a lot for anything you need to do on the server: configuration, security audits, coding, etc.
