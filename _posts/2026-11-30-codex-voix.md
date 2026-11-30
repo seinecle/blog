@@ -7,6 +7,8 @@ date_readable: 30 novembre 2026
 last_modified_at_readable: 30 novembre 2026
 categories: [AI, avatar, voice, codex, server]
 ---
+*article traduit en français avec IA, depuis l'original que j'ai écrit en anglais sans IA*
+
 Depuis plus d'un an maintenant, [ChatGPT dispose d'un mode vocal](https://chatgpt.com/fr-FR/features/voice/) qui permet d'interagir naturellement avec l'application, simplement en lui parlant.
 La conversation est fluide, il ne s'agit pas d'une simple transcription de la parole en texte.
 ChatGPT répond avec une voix humaine réaliste et reconnaissable.
