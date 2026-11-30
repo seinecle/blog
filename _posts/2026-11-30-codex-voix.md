@@ -95,7 +95,8 @@ Je serai ravi de partager mes impressions après une ou deux semaines d'utilisat
 
 Cela donne aussi un fond de vérité à ce mème qui montre les dernières touches dont j'ai encore besoin sur mon clavier 😁.
 
-<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/a1447acf-eb1c-4089-a07c-0d9af7f86daa" />
+<img width="1254" height="1254" alt="Boîtier argenté aux touches d’autorisation" src="https://github.com/user-attachments/assets/6933ebfa-c4cc-4a61-943d-c1ccdac9c895" />
+
 
 ## Prochaines étapes 😱
 
